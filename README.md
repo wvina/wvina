@@ -10,4 +10,6 @@
 <br/>
 <sub>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀──── ୨ৎ ────</sub>
 
+<img width="55" height="1" alt="" /><img src="cat-brainrot-dap-me-up.gif" width="120" alt="buh" />
+
 <br clear="left"/>
