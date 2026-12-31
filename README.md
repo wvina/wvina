@@ -1,12 +1,3 @@
-<p align="center">
-⡞⠳⣄⣀⣠⠞⢷ ֹ۪
-<p align="center">
-  <a href="https://github.com/kittinan/spotify-github-profile">
-    <img src="https://spotify-github-profile.kittinanx.com/api/view?uid=312qhgacyrslabwn2qkznxctzjlm&cover_image=true&theme=spotify-embed&show_offline=false&background_color=595959&interchange=false&profanity=false&mode=dark&bar_color=009996&bar_color_cover=false">
-  </a>
-</p>
-
-<p align="center">
-⏔⏔⏔ ꒰ ᧔ෆ᧓ ꒱ ⏔⏔⏔
-
-<p align="center"> 
+<div align="center">
+  <img src="8aeb1588b435f3cd1d8e139568b8267f.gif" width="180" alt="cat gif" />
+</div>
